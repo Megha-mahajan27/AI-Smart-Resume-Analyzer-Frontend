@@ -59,7 +59,7 @@ Add your actual screenshots here:
 
 To help freshers and job seekers understand how well their resumes match job requirements and identify skills they need to improve.
 
-## 👩‍💻 Developer
+## 👩‍💻 Author
 
 **Megha Mahajan**
 
